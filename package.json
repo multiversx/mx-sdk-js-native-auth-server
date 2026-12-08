@@ -1,6 +1,6 @@
 {
   "name": "@multiversx/sdk-native-auth-server",
-  "version": "2.2.0",
+  "version": "3.0.0",
   "description": "Native authentication server-side",
   "main": "lib/src/index.js",
   "types": "lib/src/index.d.ts",
@@ -45,6 +45,6 @@
     "bech32": "^2.0.0"
   },
   "peerDependencies": {
-    "@multiversx/sdk-core": "^15.x || ^16.x"
+    "@multiversx/sdk-core": "^16.x"
   }
 }
