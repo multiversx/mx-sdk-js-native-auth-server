@@ -15,7 +15,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/multiversx/mx-sdk-erdjs-native-auth-server.git"
+    "url": "git+https://github.com/multiversx/mx-sdk-js-native-auth-server.git"
   },
   "keywords": [
     "multiversx",
