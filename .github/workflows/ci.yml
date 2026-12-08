@@ -21,3 +21,19 @@ jobs:
       - run: npm run build
       - run: npm run lint
       - run: npm run test
+
+  # devDependency resolves sdk-core 16; the peer range also accepts 15.x
+  sdk-core-15:
+
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.x
+      - run: npm ci
+      - run: npm install --no-save --no-audit --no-fund @multiversx/sdk-core@15
+      - run: node -p "require('@multiversx/sdk-core/package.json').version"
+      - run: npm run build
+      - run: npm run test
