@@ -26,22 +26,22 @@
   "author": "MultiversX",
   "license": "GPL-3.0-or-later",
   "devDependencies": {
-    "@babel/core": "^7.29.13",
-    "@babel/preset-env": "^7.29.14",
-    "@babel/preset-typescript": "^7.29.7",
+    "@babel/core": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
+    "@babel/preset-typescript": "^7.29.17",
     "@multiversx/sdk-core": "^16.1.0",
     "@types/jest": "^30.0.0",
     "@types/node": "^24.19.4",
     "axios-mock-adapter": "^2.1.0",
     "babel-jest": "^30.5.2",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
     "jest": "^30.5.2",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.74.0"
+    "typescript-eslint": "^8.75.0"
   },
   "dependencies": {
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "bech32": "^2.0.0"
   },
   "peerDependencies": {
